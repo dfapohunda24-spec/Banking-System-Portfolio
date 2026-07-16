@@ -1,0 +1,35 @@
+/* src/pages/Customers.css
+   Styles for the customer list page only - the white "card" look for
+   each customer row, plus the error message color. */
+
+/* One customer's white card - shadow gives it a subtle "raised" look. */
+.customer-card {
+  background: var(--color-card);
+  border-radius: var(--radius);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.customer-name {
+  font-weight: bold;
+  margin: 0 0 4px;
+}
+
+.customer-detail {
+  color: var(--color-text-muted);
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+}
+
+/* Balance shown in the same blue as the header, ties the design together. */
+.customer-balance {
+  color: var(--color-primary);
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Used when the API call fails - red accent color, easy to spot. */
+.error-text {
+  color: var(--color-accent);
+}

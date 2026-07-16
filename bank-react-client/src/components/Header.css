@@ -1,0 +1,16 @@
+/* src/components/Header.css
+   Styles for the top navigation bar only. Kept in its own file so it's
+   easy to find and edit without touching other components' styles. */
+
+/* The solid blue bar itself - uses the primary color variable from index.css. */
+.site-header {
+  background: var(--color-primary);
+  color: white;
+  padding: 16px 24px;
+}
+
+/* The bank name text inside the header. */
+.site-header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}

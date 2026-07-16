@@ -1,0 +1,23 @@
+/* src/index.css
+   Global theme variables - a blue/white corporate banking palette.
+   Every component below references these variable names (e.g. var(--color-primary))
+   instead of raw hex codes, so the whole app's look can be changed from this one file. */
+
+:root {
+  --color-primary: #004a8f;      /* deep blue - header, buttons */
+  --color-primary-dark: #00305c; /* darker blue - hover states */
+  --color-accent: #d92b2b;       /* red accent - alerts, highlights */
+  --color-bg: #f4f6f8;           /* light gray page background */
+  --color-card: #ffffff;         /* white card background */
+  --color-text: #1a1a1a;         /* main text color */
+  --color-text-muted: #5a6472;   /* secondary/lighter text color */
+  --radius: 6px;                 /* consistent rounded corner size */
+}
+
+/* Applies the background/text color/font to the whole page. */
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Segoe UI", Arial, sans-serif;
+}

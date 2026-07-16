@@ -1,0 +1,9 @@
+/* src/App.css
+   Layout styling for the overall page - keeps content centered with
+   readable width instead of stretching edge-to-edge on wide screens. */
+
+.page-container {
+  max-width: 700px;
+  margin: 32px auto; /* centers horizontally, adds spacing top/bottom */
+  padding: 0 16px;   /* small side padding so text doesn't touch screen edges */
+}
